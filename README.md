@@ -1,9 +1,9 @@
-# Đề tài S07 — Thực nghiệm truy xuất Okapi BM25 cho hệ thống RAG (Nhóm 14 — UEH)
+# Đề tài S07 — Thực nghiệm truy xuất Okapi BM25 cho hệ thống RAG (Nhóm 8 — UEH)
 
 Kho mã nguồn và dữ liệu thực nghiệm cho báo cáo học phần **Nhập môn Trí tuệ nhân tạo** (`26C1INF50904202`), Đại học Kinh tế TP. Hồ Chí Minh (UEH), giảng viên hướng dẫn **TS. Hồ Thị Thanh Tuyến**.
 
 - **Tên đề tài:** Sinh tăng cường truy xuất (RAG) tạo câu trả lời của LLM dựa trên tài liệu (`S07`)
-- **Nhóm thực hiện:** Nhóm 14 (Dương Hoàng Sâm, Tiêu Lâm Định Quốc, Triệu Nguyễn Huỳnh Khang)
+- **Nhóm thực hiện:** Nhóm 8 (Dương Hoàng Sâm, Tiêu Lâm Định Quốc, Triệu Nguyễn Huỳnh Khang)
 
 ---
 
@@ -25,7 +25,7 @@ AI_S07_RAG/
 ├── README.md
 ├── requirements.txt
 ├── notebooks/
-│   └── BM25_RAG_S07_Nhom14_Run.ipynb          # Notebook 6 ô mã nguồn chạy Okapi BM25 (kèm kết quả đã chạy)
+│   └── BM25_RAG_S07_Nhom8_Run.ipynb          # Notebook 6 ô mã nguồn chạy Okapi BM25 (kèm kết quả đã chạy)
 ├── data/
 │   ├── kho_150_tu.csv                         # Kho dữ liệu tiếng Việt chia đoạn ~150 từ (41 đoạn)
 │   ├── kho_300_tu.csv                         # Kho dữ liệu tiếng Việt chia đoạn ~300 từ (22 đoạn)
@@ -57,12 +57,12 @@ AI_S07_RAG/
 ## 4. Hướng dẫn chạy lại
 
 ### Chạy trên Google Colab (khuyến nghị)
-1. Mở `notebooks/BM25_RAG_S07_Nhom14_Run.ipynb` bằng Google Colab.
+1. Mở `notebooks/BM25_RAG_S07_Nhom8_Run.ipynb` bằng Google Colab.
 2. Tải 3 tệp trong `data/` (`kho_150_tu.csv`, `kho_300_tu.csv`, `bo_20_cau_hoi_chuan.csv`) lên thanh Tệp bên trái.
 3. Chọn **Thời gian chạy → Chạy tất cả** (*Runtime → Run all*).
 
 ### Chạy cục bộ (VS Code / Jupyter)
 ```bash
 pip install -r requirements.txt
-jupyter notebook notebooks/BM25_RAG_S07_Nhom14_Run.ipynb
+jupyter notebook notebooks/BM25_RAG_S07_Nhom8_Run.ipynb
 ```
