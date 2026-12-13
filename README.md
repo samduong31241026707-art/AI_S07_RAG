@@ -30,9 +30,7 @@ AI_S07_RAG/
 │   ├── kho_150_tu.csv                         # Kho dữ liệu tiếng Việt chia đoạn ~150 từ (41 đoạn)
 │   ├── kho_300_tu.csv                         # Kho dữ liệu tiếng Việt chia đoạn ~300 từ (22 đoạn)
 │   ├── bo_20_cau_hoi_chuan.csv                # Bộ 20 câu hỏi đánh giá kèm mã đoạn chuẩn
-│   ├── Quản lý kho dữ liệu.xlsx               # Danh mục 6 nguồn học liệu mở tiếng Việt và giấy phép
-│   ├── Bộ 20 câu hỏi.xlsx                     # Bản Excel bộ 20 câu hỏi và đáp án tham chiếu
-│   └── Báo cáo kiểm tra chất lượng dữ liệu.md # Báo cáo kiểm tra chất lượng dữ liệu
+│   └── Bộ 20 câu hỏi.xlsx                     # Bản Excel bộ 20 câu hỏi và đáp án tham chiếu
 └── outputs/
     ├── ket_qua_truy_xuat.csv                  # Nhật ký 80 lượt truy xuất (4 cấu hình × 20 câu)
     ├── bang_danh_gia_chi_so.xlsx              # Bảng tổng hợp HitRate@k, Recall@k và theo 4 nhóm câu hỏi
