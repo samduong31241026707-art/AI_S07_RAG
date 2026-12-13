@@ -16,14 +16,12 @@ Notebook trong kho này bám sát yêu cầu **Mục II.4 của đề tài S07**
 - **Thư viện cài đặt lõi mã nguồn mở:** [`rank-bm25`](https://github.com/dorianbrown/rank_bm25) phiên bản `0.2.2` (lớp `BM25Okapi`) của Dorian Brown (2020), giấy phép **Apache License 2.0**.
 - **Phần nhóm tự triển khai:** Bộ tách từ tiếng Việt chuẩn Unicode NFC giữ dấu và bảo toàn ký hiệu thuật toán (`A*`, `IDA*`, `MA*`, `SMA*`, `Alpha-Beta`), các hàm kiểm thử đơn vị (`check()`) tham khảo phong cách bài thực hành môn học, vòng lặp đánh giá 4 cấu hình và vẽ biểu đồ.
 
-*(Các nội dung ngoài phạm vi lập trình truy xuất được thực hiện minh bạch: ví dụ tính toán số `RAG-Sequence` so với `RAG-Token` ở Mục 3.4 báo cáo được giải tay từng bước từ 3 điểm BM25 thực nghiệm của câu `Q04`; đối chứng 10 câu hỏi trên ChatGPT được thực hiện trực tiếp trên giao diện web và lưu kết quả tại `outputs/nhat_ky_doi_chung_llm.xlsx`.)*
-
 ---
 
 ## 2. Cấu trúc thư mục
 
 ```text
-ueh-ai-nhom14-s07-rag/
+AI_S07_RAG/
 ├── README.md
 ├── requirements.txt
 ├── notebooks/
